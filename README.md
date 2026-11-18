@@ -15,9 +15,8 @@ Until form links are set, the Endorse and Yard sign buttons open a pre-addressed
 
 ## Fonts
 
-- **Fresh Mango** (headings): not committed. The current license is desktop-only; once the webfont license is bought, add
-  `fonts/fresh-mango/FreshMango-Regular.woff2` and `FreshMango-Italic.woff2` and remove `fonts/fresh-mango/` from `.gitignore`.
-  Until then the live site falls back to Georgia for headings. The logo is unaffected: it's an outlined SVG (`images/logo-*.svg`).
+- **Fraunces** (headings and logo): free under the SIL Open Font License. Fixed at Bold 700 and Soft 50 in
+  `fonts/fraunces/Fraunces-Bold-Soft50.woff2`. The logo (`images/logo-*.svg`) is outlined, so it doesn't need the font.
 - **Georgia** (body), with **Gelasio** (free, OFL) as a look-alike fallback for devices without Georgia, such as Android.
 
 ## Local preview

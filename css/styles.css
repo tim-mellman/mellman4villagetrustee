@@ -1,20 +1,12 @@
 /* ---------- Fonts ---------- */
 
-/* Fresh Mango: display face for the wordmark and headings.
-   Placeholder until the webfont license is purchased. The font files are
-   not committed (see .gitignore), so without them headings fall back to Georgia. */
+/* Fraunces (free, OFL) for the wordmark and headings: fixed at Bold 700 and Soft 50.
+   Optical size stays variable, so big headings get the high-contrast display cut automatically. */
 @font-face {
-  font-family: "Fresh Mango";
-  src: url("../fonts/fresh-mango/FreshMango-Regular.woff2") format("woff2");
+  font-family: "Fraunces";
+  src: url("../fonts/fraunces/Fraunces-Bold-Soft50.woff2") format("woff2");
   font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Fresh Mango";
-  src: url("../fonts/fresh-mango/FreshMango-Italic.woff2") format("woff2");
-  font-style: italic;
-  font-weight: 400;
+  font-weight: 700;
   font-display: swap;
 }
 
@@ -40,7 +32,7 @@
   --line: #d8d2c6;
 
   --serif: Georgia, Gelasio, "Times New Roman", serif;
-  --display: "Fresh Mango", Georgia, Gelasio, serif;
+  --display: "Fraunces", Georgia, Gelasio, serif;
 
   --header-h: 3.5rem;
   --radius: 6px;
@@ -76,7 +68,7 @@ a:hover { color: var(--blue-deep); }
 h1, h2, h3 { line-height: 1.15; margin: 0 0 0.75rem; }
 h2 {
   font-family: var(--display);
-  font-weight: 400;
+  font-weight: 700;
   font-size: clamp(2.1rem, 7vw, 3rem);
   color: var(--blue);
 }
@@ -141,7 +133,7 @@ p { margin: 0 0 1rem; }
   width: min(100% - 2.5rem, 68rem); margin-inline: auto;
 }
 .wordmark {
-  font-family: var(--display); font-size: 1.5rem; line-height: 1;
+  font-family: var(--display); font-weight: 700; font-size: 1.5rem; line-height: 1;
   color: var(--white); text-decoration: none;
 }
 .wordmark:hover { color: var(--white); }
@@ -227,7 +219,7 @@ html:not(.js) .menu-toggle { display: none; }
 .priorities > li::before {
   content: counter(priority);
   display: block;
-  font-family: var(--display); font-size: 3rem; line-height: 1;
+  font-family: var(--display); font-weight: 700; font-size: 3rem; line-height: 1;
   color: var(--blue);
   margin-bottom: 0.5rem;
 }

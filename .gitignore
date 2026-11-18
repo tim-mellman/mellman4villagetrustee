@@ -1,5 +1,2 @@
-# Fresh Mango webfont files stay out of the repo until the webfont license is purchased.
-fonts/fresh-mango/
-
 # Local, self-contained preview (built by scripts/build_preview.py)
 preview.html
