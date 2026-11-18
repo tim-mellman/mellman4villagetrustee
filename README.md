@@ -15,7 +15,7 @@ Until form links are set, the Endorse and Yard sign buttons open a pre-addressed
 
 ## Fonts
 
-- **Fraunces** (headings and logo): free under the SIL Open Font License. Fixed at Bold 700 and Soft 50 in
+- **Fraunces** (headings and logo): free under the SIL Open Font License. Fixed at Bold 700, Soft 50, and Wonky on in
   `fonts/fraunces/Fraunces-Bold-Soft50.woff2`. The logo (`images/logo-*.svg`) is outlined, so it doesn't need the font.
 - **Georgia** (body), with **Gelasio** (free, OFL) as a look-alike fallback for devices without Georgia, such as Android.
 

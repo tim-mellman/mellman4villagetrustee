@@ -1,6 +1,6 @@
 /* ---------- Fonts ---------- */
 
-/* Fraunces (free, OFL) for the wordmark and headings: fixed at Bold 700 and Soft 50.
+/* Fraunces (free, OFL) for the wordmark and headings: fixed at Bold 700, Soft 50, and Wonky on.
    Optical size stays variable, so big headings get the high-contrast display cut automatically. */
 @font-face {
   font-family: "Fraunces";
