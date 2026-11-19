@@ -3,11 +3,11 @@
   You don't need to touch the HTML to add endorsements or swap in form links.
 */
 window.SITE_DATA = {
-  // Paste the Google Form links here once they exist. Until then, the buttons
-  // open an email to the campaign address with a pre-filled subject line.
+  // Google Form links. If one is left empty (""), its buttons fall back to
+  // opening an email to the campaign address with a pre-filled subject line.
   forms: {
-    endorse: "",
-    yardSign: ""
+    endorse: "https://forms.gle/Z9bdqhC7HQWrsKmL9",
+    yardSign: "https://forms.gle/FY7shUWEiqyp2STt9"
   },
 
   // Community leaders: name plus role, shown in the order listed.
