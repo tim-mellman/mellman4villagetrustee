@@ -8,7 +8,7 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 ROOT = REPO / "site"  # the published website files
-MIME = {".woff2": "font/woff2", ".jpg": "image/jpeg", ".svg": "image/svg+xml"}
+MIME = {".woff2": "font/woff2", ".jpg": "image/jpeg", ".svg": "image/svg+xml", ".webp": "image/webp"}
 
 
 def data_uri(path: Path) -> str:
@@ -34,7 +34,7 @@ for name in ("js/head.js", "js/site-data.js", "js/main.js"):
 # Images: drop srcset and point each src at the largest version, inlined.
 html = re.sub(r'\s*srcset="[^"]*"', "", html)
 html = re.sub(r'\s*sizes="[^"]*"', "", html)
-html = html.replace("images/nate-600.jpg", "images/nate-1000.jpg").replace("images/family-800.jpg", "images/family-1400.jpg")
+html = html.replace("images/nate-600.jpg", "images/nate-1000.jpg").replace("images/family-800.jpg", "images/family-1400.jpg").replace("images/yard-sign-700.webp", "images/yard-sign-1200.webp")
 html = re.sub(r'(src|href)="(images/[^"]+)"', lambda m: f'{m.group(1)}="{data_uri(ROOT / m.group(2))}"', html)
 
 out = REPO / "preview.html"
