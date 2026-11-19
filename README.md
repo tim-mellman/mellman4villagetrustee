@@ -8,11 +8,11 @@ Campaign website. Plain HTML/CSS/JS with no build step. Everything that gets pub
 | To change… | Edit |
 | --- | --- |
 | Endorsements (leaders and neighbors) | `site/js/site-data.js` (format examples are in the comments) |
-| Google Form links for "Endorse" and "Yard sign" buttons | `site/js/site-data.js` → `forms` |
+| Google Form link for the "Endorse Nate / Request a yard sign" buttons | `site/js/site-data.js` → `forms.support` |
 | Page text | `site/index.html` |
 | Colors and fonts | top of `site/css/styles.css` |
 
-If a form link is ever left empty, its buttons fall back to a pre-addressed email to the campaign inbox.
+If the form link is ever left empty, the buttons fall back to a pre-addressed email to the campaign inbox.
 
 Once a custom domain is set up, update the `og:image` and `og:url` addresses in `site/index.html`
 (they control the preview image when the site is shared on social media).

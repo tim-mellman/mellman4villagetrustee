@@ -3,11 +3,11 @@
   You don't need to touch the HTML to add endorsements or swap in form links.
 */
 window.SITE_DATA = {
-  // Google Form links. If one is left empty (""), its buttons fall back to
-  // opening an email to the campaign address with a pre-filled subject line.
+  // Google Form for endorsements and yard sign requests (one combined form).
+  // Every "Endorse Nate / Request a yard sign" button uses this link. If it's left
+  // empty (""), the buttons open an email to the campaign instead.
   forms: {
-    endorse: "https://forms.gle/Z9bdqhC7HQWrsKmL9",
-    yardSign: "https://forms.gle/FY7shUWEiqyp2STt9"
+    support: "https://forms.gle/ytr6ptRCoAYtJgRi7"
   },
 
   // ---------------------------------------------------------------------------
