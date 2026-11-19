@@ -23,8 +23,8 @@
   --blue: #2e5c70;        /* from the logo mockup */
   --blue-deep: #234a5b;
   --blue-tint: #e6eef1;
-  --gold: #f0c05a;        /* warm accent for the main call to action */
-  --gold-hover: #f6d17f;
+  --red: #b5432f;         /* brick red: main call to action and occasional accent */
+  --red-hover: #9c3624;
   --ink: #1d2a31;
   --ink-soft: #4a5a62;
   --paper: #f7f4ee;
@@ -63,7 +63,9 @@ img { max-width: 100%; height: auto; display: block; }
 a { color: var(--blue); text-underline-offset: 0.15em; }
 a:hover { color: var(--blue-deep); }
 
-:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
+.site-header :focus-visible, .hero :focus-visible, .section--blue :focus-visible,
+.action-bar :focus-visible, .site-footer :focus-visible { outline-color: var(--white); }
 
 h1, h2, h3 { line-height: 1.15; margin: 0 0 0.75rem; }
 h2 {
@@ -92,6 +94,9 @@ p { margin: 0 0 1rem; }
 .section--blue a:not(.button) { color: var(--white); }
 
 .lead { font-size: 1.25rem; }
+
+/* Brick red accent on selected section headings */
+#meet-nate h2, #issues h2 { color: var(--red); }
 .hint { color: var(--ink-soft); font-style: italic; }
 
 /* ---------- Buttons ---------- */
@@ -105,8 +110,8 @@ p { margin: 0 0 1rem; }
   cursor: pointer;
   transition: background-color 0.15s, color 0.15s, border-color 0.15s;
 }
-.button--gold { background: var(--gold); color: var(--ink); }
-.button--gold:hover { background: var(--gold-hover); color: var(--ink); }
+.button--red { background: var(--red); color: var(--white); }
+.button--red:hover { background: var(--red-hover); color: var(--white); }
 .button--blue { background: var(--blue); color: var(--white); }
 .button--blue:hover { background: var(--blue-deep); color: var(--white); }
 .button--outline-light { border-color: rgba(255,255,255,0.85); color: var(--white); }
@@ -206,7 +211,7 @@ html:not(.js) .menu-toggle { display: none; }
 
 .roles { padding-left: 1.25rem; margin: 0 0 1.25rem; }
 .roles li { margin-bottom: 0.5rem; padding-left: 0.25rem; }
-.roles li::marker { color: var(--blue); }
+.roles li::marker { color: var(--red); }
 
 /* ---------- Priorities ---------- */
 
@@ -310,7 +315,7 @@ html:not(.js) .menu-toggle { display: none; }
   .nav-links a { padding: 0.25rem 0; font-size: 1rem; border: 0; }
   .nav-links a:not(.button):hover { text-decoration: underline; }
   .nav-links__cta { display: block; }
-  .nav-links__cta .button { display: inline-flex; min-height: 2.4rem; padding: 0.35rem 1rem; color: var(--ink); }
+  .nav-links__cta .button { display: inline-flex; min-height: 2.4rem; padding: 0.35rem 1rem; color: var(--white); }
 
   .section { padding: 5rem 0; }
 
