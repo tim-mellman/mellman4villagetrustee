@@ -195,12 +195,12 @@ html:not(.js) .menu-toggle { display: none; }
   display: grid; gap: 1.75rem;
   grid-template-areas: "text" "photo" "intro";
 }
-.hero__text { grid-area: text; }
+.hero__text { grid-area: text; text-align: center; }  /* centered on phones; left-aligned on desktop below */
 .hero__photo { grid-area: photo; margin: 0; }
 .hero__intro { grid-area: intro; }
 
 .hero__logo { margin: 0 0 1rem; }
-.hero__logo img { width: 100%; max-width: 34rem; }
+.hero__logo img { width: 100%; max-width: 34rem; margin-inline: auto; }
 .hero__tagline {
   font-size: clamp(1.25rem, 5vw, 1.6rem); font-style: italic; line-height: 1.35;
   margin: 0;
@@ -335,7 +335,8 @@ html:not(.js) .menu-toggle { display: none; }
     column-gap: 4rem; row-gap: 2rem;
     align-items: start;
   }
-  .hero__text { align-self: end; }
+  .hero__text { align-self: end; text-align: left; }
+  .hero__logo img { margin-inline: 0; }
 
   .neighbors { columns: 4; }
 }
