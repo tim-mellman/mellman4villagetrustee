@@ -288,6 +288,13 @@ html:not(.js) .menu-toggle { display: none; }
 /* ---------- Get involved ---------- */
 
 .button-row--stack .button { flex-basis: 100%; }
+.yard-sign { margin: 1.75rem 0 0; }
+/* White frame so the sign's blue top edge doesn't blend into the blue section */
+.yard-sign img {
+  width: 100%; background: var(--white); padding: 0.4rem;
+  border-radius: var(--radius); box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+}
+.yard-sign figcaption { margin-top: 0.75rem; font-style: italic; text-align: center; }
 .contact { margin-top: 2rem; overflow-wrap: anywhere; }
 
 /* ---------- Footer ---------- */
