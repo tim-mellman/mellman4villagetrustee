@@ -6,7 +6,8 @@ Usage: python3 scripts/build_preview.py
 import base64, re
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+REPO = Path(__file__).resolve().parent.parent
+ROOT = REPO / "site"  # the published website files
 MIME = {".woff2": "font/woff2", ".jpg": "image/jpeg", ".svg": "image/svg+xml"}
 
 
@@ -26,7 +27,7 @@ html = re.sub(r'<link rel="stylesheet" href="css/styles.css">', lambda _: f"<sty
 html = re.sub(r'\s*<link rel="preload"[^>]*>', "", html)
 
 # Inline scripts.
-for name in ("js/site-data.js", "js/main.js"):
+for name in ("js/head.js", "js/site-data.js", "js/main.js"):
     js = (ROOT / name).read_text()
     html = html.replace(f'<script src="{name}"></script>', f"<script>\n{js}\n</script>")
 
@@ -36,6 +37,6 @@ html = re.sub(r'\s*sizes="[^"]*"', "", html)
 html = html.replace("images/nate-600.jpg", "images/nate-1000.jpg").replace("images/family-800.jpg", "images/family-1400.jpg")
 html = re.sub(r'(src|href)="(images/[^"]+)"', lambda m: f'{m.group(1)}="{data_uri(ROOT / m.group(2))}"', html)
 
-out = ROOT / "preview.html"
+out = REPO / "preview.html"
 out.write_text(html)
 print(f"Wrote {out} ({out.stat().st_size // 1024} KB)")

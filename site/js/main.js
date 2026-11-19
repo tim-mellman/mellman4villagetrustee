@@ -67,6 +67,7 @@
       var empty = el("li", "Be one of the first to add your name.");
       empty.className = "empty";
       list.appendChild(empty);
+      list.classList.add("is-empty");
     } else {
       count.textContent = "(" + neighbors.length + " and counting)";
     }

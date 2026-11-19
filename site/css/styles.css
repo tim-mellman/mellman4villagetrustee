@@ -276,6 +276,7 @@ html:not(.js) .menu-toggle { display: none; }
 .neighbors { columns: 2; column-gap: 1.5rem; }
 .neighbors li { padding: 0.2rem 0; break-inside: avoid; }
 .empty { color: var(--ink-soft); font-style: italic; }
+.neighbors.is-empty { columns: 1; }
 
 .endorse-cta {
   margin-top: 2.5rem; padding: 1.5rem;
@@ -340,3 +341,9 @@ html:not(.js) .menu-toggle { display: none; }
 
   .neighbors { columns: 4; }
 }
+
+/* ---------- 404 page ---------- */
+
+.not-found { min-height: 100vh; display: grid; align-items: center; text-align: center; }
+.not-found img { width: 100%; max-width: 26rem; margin: 0 auto 2.5rem; }
+.not-found h1 { font-family: var(--display); font-size: clamp(2rem, 7vw, 2.75rem); }
