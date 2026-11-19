@@ -25,6 +25,7 @@
   --blue-tint: #e6eef1;
   --red: #b5432f;         /* brick red: main call to action and occasional accent */
   --red-hover: #9c3624;
+  --red-tint: #f6e4df;
   --ink: #1d2a31;
   --ink-soft: #4a5a62;
   --paper: #f7f4ee;
@@ -112,6 +113,13 @@ p { margin: 0 0 1rem; }
 }
 .button--red { background: var(--red); color: var(--white); }
 .button--red:hover { background: var(--red-hover); color: var(--white); }
+/* On blue backgrounds, red buttons flip to white with red text so they stand out from the blue */
+.site-header .button--red, .hero .button--red, .section--blue .button--red, .action-bar .button--red {
+  background: var(--white); color: var(--red);
+}
+.site-header .button--red:hover, .hero .button--red:hover, .section--blue .button--red:hover, .action-bar .button--red:hover {
+  background: var(--red-tint); color: var(--red-hover);
+}
 .button--blue { background: var(--blue); color: var(--white); }
 .button--blue:hover { background: var(--blue-deep); color: var(--white); }
 .button--outline-light { border-color: rgba(255,255,255,0.85); color: var(--white); }
@@ -239,17 +247,17 @@ html:not(.js) .menu-toggle { display: none; }
   list-style: none; cursor: pointer;
   display: flex; justify-content: space-between; align-items: center; gap: 1rem;
   padding: 1.1rem 0;
-  font-size: 1.2rem; font-weight: 700; color: var(--blue-deep);
+  font-size: 1.2rem; font-weight: 700; color: var(--red);
 }
 .issues summary::-webkit-details-marker { display: none; }
 .issues summary::after {
   content: "+"; flex: none;
   width: 2rem; height: 2rem; display: grid; place-items: center;
-  border-radius: 50%; background: var(--blue-tint); color: var(--blue);
+  border-radius: 50%; background: var(--red-tint); color: var(--red);
   font-size: 1.4rem; font-weight: 400; line-height: 1;
 }
 .issues details[open] summary::after { content: "–"; }
-.issues summary:hover { color: var(--blue); }
+.issues summary:hover { color: var(--red-hover); }
 .issues__body { padding: 0 0 1.25rem; }
 
 /* ---------- Endorsements ---------- */
@@ -315,7 +323,7 @@ html:not(.js) .menu-toggle { display: none; }
   .nav-links a { padding: 0.25rem 0; font-size: 1rem; border: 0; }
   .nav-links a:not(.button):hover { text-decoration: underline; }
   .nav-links__cta { display: block; }
-  .nav-links__cta .button { display: inline-flex; min-height: 2.4rem; padding: 0.35rem 1rem; color: var(--white); }
+  .nav-links__cta .button { display: inline-flex; min-height: 2.4rem; padding: 0.35rem 1rem; }
 
   .section { padding: 5rem 0; }
 
