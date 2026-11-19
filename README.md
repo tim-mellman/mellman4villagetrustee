@@ -8,7 +8,7 @@ Campaign website. Plain HTML/CSS/JS with no build step. Everything that gets pub
 | To change… | Edit |
 | --- | --- |
 | Endorsements (leaders and neighbors) | `site/js/site-data.js` (format examples are in the comments) |
-| Google Form link for the "Endorse Nate & get a yard sign" buttons | `site/js/site-data.js` → `forms.support` |
+| Google Form link for the "Endorse Nate / Request a yard sign" buttons | `site/js/site-data.js` → `forms.support` |
 | Page text | `site/index.html` |
 | Colors and fonts | top of `site/css/styles.css` |
 

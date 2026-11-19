@@ -4,7 +4,7 @@
 */
 window.SITE_DATA = {
   // Google Form for endorsements and yard sign requests (one combined form).
-  // Every "Endorse Nate & get a yard sign" button uses this link. If it's left
+  // Every "Endorse Nate / Request a yard sign" button uses this link. If it's left
   // empty (""), the buttons open an email to the campaign instead.
   forms: {
     support: "https://forms.gle/ytr6ptRCoAYtJgRi7"

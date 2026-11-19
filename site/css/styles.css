@@ -130,7 +130,11 @@ p { margin: 0 0 1rem; }
 }
 
 .button-row { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.5rem; }
+.nowrap { white-space: nowrap; }
 .button-row .button { flex: 1 1 12rem; }
+@media (max-width: 599px) {
+  .button-row .button { padding-inline: 0.75rem; }
+}
 
 /* ---------- Header ---------- */
 
