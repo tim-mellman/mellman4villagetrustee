@@ -1,1 +1,38 @@
-# mellman-village-trustee
+# Nate Mellman for River Forest Village Trustee
+
+Campaign website. Plain HTML/CSS/JS with no build step. Everything that gets published lives in `site/`;
+`netlify.toml` tells Netlify to publish only that folder and sets the security headers.
+
+## Common edits
+
+| To change… | Edit |
+| --- | --- |
+| Endorsements (leaders and neighbors) | `site/js/site-data.js` (format examples are in the comments) |
+| Google Form links for "Endorse" and "Yard sign" buttons | `site/js/site-data.js` → `forms` |
+| Page text | `site/index.html` |
+| Colors and fonts | top of `site/css/styles.css` |
+
+If a form link is ever left empty, its buttons fall back to a pre-addressed email to the campaign inbox.
+
+Once a custom domain is set up, update the `og:image` and `og:url` addresses in `site/index.html`
+(they control the preview image when the site is shared on social media).
+
+## Security
+
+`netlify.toml` sends headers that only allow scripts, styles, fonts, and images from this site itself.
+That means no inline `<script>` or `style="…"` in the HTML, and no third-party embeds or scripts,
+unless the Content-Security-Policy there is updated to allow them.
+
+## Fonts
+
+- **Fraunces** (headings and logo): free under the SIL Open Font License. Fixed at Bold 700, Soft 50, and Wonky on in
+  `site/fonts/fraunces/Fraunces-Bold-Soft50.woff2`. The logo (`site/images/logo-*.svg`) is outlined, so it doesn't need the font.
+- **Georgia** (body), with **Gelasio** (free, OFL) as a look-alike fallback for devices without Georgia, such as Android.
+
+## Local preview
+
+Open `site/index.html` in a browser, or build a single-file preview you can send to a phone:
+
+```bash
+python3 scripts/build_preview.py
+```
