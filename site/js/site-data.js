@@ -3,11 +3,12 @@
   You don't need to touch the HTML to add endorsements or swap in form links.
 */
 window.SITE_DATA = {
-  // Google Form links. If one is left empty (""), its buttons fall back to
-  // opening an email to the campaign address with a pre-filled subject line.
+  // Google Form links. Endorsements and yard sign requests share one combined form,
+  // so both sets of buttons point to the same link. If one is left empty (""), its
+  // buttons fall back to opening an email to the campaign with a pre-filled subject line.
   forms: {
-    endorse: "https://forms.gle/Z9bdqhC7HQWrsKmL9",
-    yardSign: "https://forms.gle/FY7shUWEiqyp2STt9"
+    endorse: "https://forms.gle/ytr6ptRCoAYtJgRi7",
+    yardSign: "https://forms.gle/ytr6ptRCoAYtJgRi7"
   },
 
   // ---------------------------------------------------------------------------
