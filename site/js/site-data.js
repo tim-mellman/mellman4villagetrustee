@@ -19,6 +19,9 @@ window.SITE_DATA = {
   // Format (copy a line, fill it in, and keep the comma between entries):
   //   { name: "Jane Smith", role: "Former River Forest Village Trustee" },
   leaders: [
+    { name: "Cathy Adduci", role: "River Forest Village President" },
+    { name: "Frowene Rodgers", role: "Fire and Police Commissioner" },
+    { name: "Kevin Horan", role: "Fire and Police Commissioner" },
   ],
 
   // River Forest neighbors: just names, in any order.
@@ -27,5 +30,8 @@ window.SITE_DATA = {
   //   "Jane Smith",
   //   "John Doe",
   neighbors: [
+    "Elyse Cutler",
+    "Giovanni Giannotti",
+    "Amy Guralnick",
   ]
 };
