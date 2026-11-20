@@ -22,6 +22,10 @@ window.SITE_DATA = {
     { name: "Cathy Adduci", role: "River Forest Village President" },
     { name: "Frowene Rodgers", role: "Fire and Police Commissioner" },
     { name: "Kevin Horan", role: "Fire and Police Commissioner" },
+    { name: "Katie Bevan", role: "D90 Board of Education member and former River Forest Public Library Trustee" },
+    { name: "Eric Isenberg", role: "D90 Board of Education member" },
+    { name: "Mike Trucco", role: "Former Fire and Police Commission chair" },
+    { name: "Ori Gottlieb", role: "Economic Development Commission member" },
   ],
 
   // River Forest neighbors: just names, in any order.
@@ -33,5 +37,7 @@ window.SITE_DATA = {
     "Elyse Cutler",
     "Giovanni Giannotti",
     "Amy Guralnick",
+    "Kim Lefko",
+    "Steve Lefko",
   ]
 };
