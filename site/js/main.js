@@ -68,7 +68,7 @@
   var list = document.getElementById("neighbors-list");
   var count = document.getElementById("neighbor-count");
   var more = document.getElementById("neighbors-more");
-  var SHOW = 30;
+  var SHOW = 32; // names shown before "Show all"; a multiple of 2 and 4 so phone and desktop rows end full
 
   if (list) {
     if (neighbors.length === 0) {
