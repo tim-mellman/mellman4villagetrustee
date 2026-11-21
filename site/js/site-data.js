@@ -58,6 +58,8 @@ window.SITE_DATA = {
     "Steve Lefko",
     "Susan Lissuzzo",
     "Camille McLamb",
+    "Chris Niewoehner",
+    "Rachel Niewoehner",
     "Dan Potter",
     "Clara Rubinstein",
     "Peter Schonman",
