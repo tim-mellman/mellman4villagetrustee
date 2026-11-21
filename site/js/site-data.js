@@ -19,13 +19,17 @@ window.SITE_DATA = {
   // Format (copy a line, fill it in, and keep the comma between entries):
   //   { name: "Jane Smith", role: "Former River Forest Village Trustee" },
   leaders: [
+    // Ordered by seniority: current elected officials, then former elected
+    // officials, then current and former commission members.
     { name: "Cathy Adduci", role: "River Forest Village President" },
-    { name: "Frowene Rodgers", role: "Fire and Police Commissioner" },
-    { name: "Kevin Horan", role: "Fire and Police Commissioner" },
     { name: "Katie Bevan", role: "D90 Board of Education member and former River Forest Public Library Trustee" },
     { name: "Eric Isenberg", role: "D90 Board of Education member" },
+    { name: "Jeff Blaine", role: "Former D90 Board of Education president" },
+    { name: "Frowene Harvey-Rodgers", role: "Fire and Police Commissioner" },
+    { name: "Kevin Horan", role: "Fire and Police Commissioner" },
     { name: "Mike Trucco", role: "Former Fire and Police Commission chair" },
     { name: "Ori Gottlieb", role: "Economic Development Commission member" },
+    { name: "Ross Lissuzzo", role: "Ethics Commission member" },
   ],
 
   // River Forest neighbors: just names, in any order.
@@ -34,10 +38,35 @@ window.SITE_DATA = {
   //   "Jane Smith",
   //   "John Doe",
   neighbors: [
+    "Joe Baker",
+    "Peter Bevan",
+    "Sue Blaine",
+    "Aaron Burnstein",
+    "Raj Chiplunker",
+    "Sheba Chiplunker",
+    "Mindy Credi",
     "Elyse Cutler",
+    "Art Feierberg",
+    "Patricia Feierberg",
+    "Ron Friedman",
+    "Carol Gerson",
+    "Gary Gerson",
     "Giovanni Giannotti",
     "Amy Guralnick",
+    "Becca Kaufman",
     "Kim Lefko",
     "Steve Lefko",
+    "Susan Lissuzzo",
+    "Camille McLamb",
+    "Dan Potter",
+    "Clara Rubinstein",
+    "Peter Schonman",
+    "Dania Sharma",
+    "Vivek Sharma",
+    "Adam Stern",
+    "Vladimir Tsesis",
+    "Holly Utter",
+    "Bob Zeh",
+    "Mary Anne Zeh",
   ]
 };
