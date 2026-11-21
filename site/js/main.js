@@ -53,7 +53,15 @@
     });
   }
 
-  var lastWord = function (name) { return name.trim().split(/\s+/).pop().toLowerCase(); };
+  // Sort key is the last name, keeping prefixes like "St", "Van" or "De" with it,
+  // so "Joyce St Clair" sorts under S rather than C.
+  var PREFIXES = ["st", "st.", "saint", "van", "von", "de", "del", "della", "der", "di", "da", "du", "la", "le", "mac"];
+  var lastWord = function (name) {
+    var words = name.trim().toLowerCase().split(/\s+/);
+    var i = words.length - 1;
+    while (i > 1 && PREFIXES.indexOf(words[i - 1]) !== -1) i--;
+    return words.slice(i).join(" ");
+  };
   var neighbors = (data.neighbors || []).slice().sort(function (a, b) {
     return lastWord(a).localeCompare(lastWord(b), undefined, { numeric: true }) || a.localeCompare(b);
   });
