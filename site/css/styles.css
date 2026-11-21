@@ -277,10 +277,12 @@ html:not(.js) .menu-toggle { display: none; }
 .leaders span { color: var(--ink-soft); font-size: 1rem; }
 
 .count { font-weight: 400; color: var(--ink-soft); font-size: 1rem; white-space: nowrap; }
-.neighbors { columns: 2; column-gap: 1.5rem; }
-.neighbors li { padding: 0.2rem 0; break-inside: avoid; }
+/* Names fill row by row, so revealing more ("Show all") only adds rows at the
+   bottom instead of reshuffling the columns above. */
+.neighbors { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 1.5rem; }
+.neighbors li { padding: 0.2rem 0; }
 .empty { color: var(--ink-soft); font-style: italic; }
-.neighbors.is-empty { columns: 1; }
+.neighbors.is-empty { grid-template-columns: 1fr; }
 
 .endorse-cta {
   margin-top: 2.5rem; padding: 1.5rem 1rem;
@@ -319,7 +321,7 @@ html:not(.js) .menu-toggle { display: none; }
 /* ---------- Larger screens ---------- */
 
 @media (min-width: 600px) {
-  .neighbors { columns: 3; }
+  .neighbors { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .button-row--stack .button { flex-basis: 12rem; }
 }
 
@@ -337,7 +339,7 @@ html:not(.js) .menu-toggle { display: none; }
   .hero__text { align-self: end; text-align: left; }
   .hero__logo img { margin-inline: 0; }
 
-  .neighbors { columns: 4; }
+  .neighbors { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 
 /* ---------- 404 page ---------- */
