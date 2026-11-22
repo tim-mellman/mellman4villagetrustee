@@ -54,7 +54,7 @@
   }
 
   // Sort key is the last name, keeping prefixes like "St", "Van" or "De" with it,
-  // so "Joyce St Clair" sorts under S rather than C.
+  // so "Joyce St. Clair" sorts under S rather than C.
   var PREFIXES = ["st", "st.", "saint", "van", "von", "de", "del", "della", "der", "di", "da", "du", "la", "le", "mac"];
   var lastWord = function (name) {
     var words = name.trim().toLowerCase().split(/\s+/);
@@ -66,9 +66,6 @@
     return lastWord(a).localeCompare(lastWord(b), undefined, { numeric: true }) || a.localeCompare(b);
   });
   var list = document.getElementById("neighbors-list");
-  var count = document.getElementById("neighbor-count");
-  var more = document.getElementById("neighbors-more");
-  var SHOW = 24; // names shown before "Show all"; divisible by 2, 3, and 4 so the last row is full at every width
 
   if (list) {
     if (neighbors.length === 0) {
@@ -76,24 +73,9 @@
       empty.className = "empty";
       list.appendChild(empty);
       list.classList.add("is-empty");
-    // } else {
-    //   count.textContent = "(" + neighbors.length + " and counting)";
     }
-    neighbors.forEach(function (name, i) {
-      var li = el("li", name);
-      // if (i >= SHOW) { li.hidden = true; li.className = "extra"; }
-      list.appendChild(li);
+    neighbors.forEach(function (name) {
+      list.appendChild(el("li", name));
     });
-    // if (neighbors.length > SHOW) {
-    //   more.hidden = false;
-    //   more.textContent = "Show all " + neighbors.length + " neighbors";
-    //   more.setAttribute("aria-expanded", "false");
-    //   more.addEventListener("click", function () {
-    //     var expanded = more.getAttribute("aria-expanded") === "true";
-    //     list.querySelectorAll(".extra").forEach(function (li) { li.hidden = expanded; });
-    //     more.setAttribute("aria-expanded", String(!expanded));
-    //     more.textContent = expanded ? "Show all " + neighbors.length + " neighbors" : "Show fewer";
-    //   });
-    // }
   }
 })();
