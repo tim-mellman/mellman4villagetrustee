@@ -81,19 +81,19 @@
     }
     neighbors.forEach(function (name, i) {
       var li = el("li", name);
-      if (i >= SHOW) { li.hidden = true; li.className = "extra"; }
+      // if (i >= SHOW) { li.hidden = true; li.className = "extra"; }
       list.appendChild(li);
     });
-    if (neighbors.length > SHOW) {
-      more.hidden = false;
-      more.textContent = "Show all " + neighbors.length + " neighbors";
-      more.setAttribute("aria-expanded", "false");
-      more.addEventListener("click", function () {
-        var expanded = more.getAttribute("aria-expanded") === "true";
-        list.querySelectorAll(".extra").forEach(function (li) { li.hidden = expanded; });
-        more.setAttribute("aria-expanded", String(!expanded));
-        more.textContent = expanded ? "Show all " + neighbors.length + " neighbors" : "Show fewer";
-      });
-    }
+    // if (neighbors.length > SHOW) {
+    //   more.hidden = false;
+    //   more.textContent = "Show all " + neighbors.length + " neighbors";
+    //   more.setAttribute("aria-expanded", "false");
+    //   more.addEventListener("click", function () {
+    //     var expanded = more.getAttribute("aria-expanded") === "true";
+    //     list.querySelectorAll(".extra").forEach(function (li) { li.hidden = expanded; });
+    //     more.setAttribute("aria-expanded", String(!expanded));
+    //     more.textContent = expanded ? "Show all " + neighbors.length + " neighbors" : "Show fewer";
+    //   });
+    // }
   }
 })();
