@@ -68,7 +68,7 @@
   var list = document.getElementById("neighbors-list");
   var count = document.getElementById("neighbor-count");
   var more = document.getElementById("neighbors-more");
-  var SHOW = 30;
+  var SHOW = 24; // names shown before "Show all"; divisible by 2, 3, and 4 so the last row is full at every width
 
   if (list) {
     if (neighbors.length === 0) {
