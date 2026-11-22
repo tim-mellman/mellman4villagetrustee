@@ -76,8 +76,8 @@
       empty.className = "empty";
       list.appendChild(empty);
       list.classList.add("is-empty");
-    } else {
-      count.textContent = "(" + neighbors.length + " and counting)";
+    // } else {
+    //   count.textContent = "(" + neighbors.length + " and counting)";
     }
     neighbors.forEach(function (name, i) {
       var li = el("li", name);
