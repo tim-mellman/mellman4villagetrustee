@@ -48,7 +48,6 @@ window.SITE_DATA = {
     "Mindy Credi",
     "Elyse Cutler",
     "Artur Feierberg",
-    "Patricia Feierberg",
     "Ron Friedman",
     "Carol Gerson",
     "Gary Gerson",
