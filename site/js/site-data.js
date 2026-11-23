@@ -22,6 +22,7 @@ window.SITE_DATA = {
     // Ordered by seniority: current elected officials, then former elected
     // officials, then current and former commission members.
     { name: "Cathy Adduci", role: "River Forest Village President" },
+    { name: "Lisa Gillis", role: "River Forest Village Trustee" },
     { name: "Katie Bevan", role: "D90 Board of Education member and former River Forest Public Library Trustee" },
     { name: "Eric Isenberg", role: "D90 Board of Education member" },
     { name: "Kristine Mackey", role: "D90 Board of Education member" },
@@ -33,6 +34,8 @@ window.SITE_DATA = {
     { name: "Ori Gottlieb", role: "Economic Development Commission member" },
     { name: "Ross Lissuzzo", role: "Ethics Commission member" },
     { name: "Janet Saeger", role: "Historic Preservation Commission member" },
+    { name: "Rick Gillis", role: "Traffic and Safety Commission member" },
+    { name: "Corina Davis", role: "Development Review Board and Zoning Board of Appeals member" },
   ],
 
   // River Forest neighbors: just names, in any order.
