@@ -42,6 +42,7 @@ window.SITE_DATA = {
   //   "John Doe",
   neighbors: [
     "Paul Aanonsen",
+    "Rowena Abrahams",
     "Joe Baker",
     "Peter Bevan",
     "Sue Blaine",
@@ -69,6 +70,7 @@ window.SITE_DATA = {
     "Steve Lefko",
     "Susan Lissuzzo",
     "Camille McLamb",
+    "Joe Mitzenmacher",
     "Chris Niewoehner",
     "Rachel Niewoehner",
     "Ted Perlstein",
@@ -77,6 +79,7 @@ window.SITE_DATA = {
     "David Robson",
     "Robin Rothbard",
     "Clara Rubinstein",
+    "Stacy Saunders",
     "Richard Schneider",
     "Susan Schneider",
     "Peter Schonman",

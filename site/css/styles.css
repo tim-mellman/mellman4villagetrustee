@@ -206,7 +206,7 @@ html:not(.js) .menu-toggle { display: none; }
   margin: 0;
 }
 .hero__photo img {
-  width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 70%;
+  width: 100%; height: auto;  /* shown uncropped, exactly as supplied */
   border-radius: var(--radius);
 }
 .hero__intro p { font-size: 1.15rem; margin: 0; }
