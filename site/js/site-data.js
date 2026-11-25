@@ -52,6 +52,7 @@ window.SITE_DATA = {
     "Joe Baker",
     "Peter Bevan",
     "Sue Blaine",
+    "Kim Briggs",
     "Aaron Burnstein",
     "Sheba Chiplunkar",
     "Lauren Conway",
