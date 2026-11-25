@@ -6,6 +6,14 @@
   # No build step: the site is plain HTML, CSS, and JavaScript.
   command = ""
 
+# Send visitors on the old netlify.app address to the campaign domain.
+# (Deploy previews use deploy-preview-N--... addresses, so they aren't affected.)
+[[redirects]]
+  from = "https://mellman4villagetrustee.netlify.app/*"
+  to = "https://mellman4villagetrustee.com/:splat"
+  status = 301
+  force = true
+
 [[headers]]
   for = "/*"
   [headers.values]

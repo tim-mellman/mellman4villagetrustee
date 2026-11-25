@@ -13,11 +13,13 @@ Plain HTML/CSS/JS, no build step; published files live in `site/`. Content edits
 Done before launch: `netlify.toml` publishes only `site/` and sets security headers (strict CSP, so no inline
 scripts/styles or third-party embeds without updating it); placeholder endorsements replaced with commented format examples.
 
-Once the site is live (or the domain changes), remind Tim of these and offer to do them:
+Live at https://mellman4villagetrustee.com (custom domain connected; www and netlify.app forward to it).
+Post-launch security checks passed on the custom domain (headers sent, private files 404, no secrets shipped).
+
+If the domain or hosting ever changes, remind Tim of these and offer to do them:
 1. Re-check the live site: fetch the deployed JS/HTML and search for `sk-`, `key`, `secret`, `token`; confirm `/.env`,
    `/README.md`, `/CLAUDE.md` and `/netlify.toml` all 404; confirm the security headers are actually being sent.
-2. After the custom domain (likely Mellman4VillageTrustee.com) is connected, update `og:image`/`og:url` in `site/index.html`
-   (currently the netlify.app address) and make sure HTTPS is on in Netlify.
+2. Update `og:image`/`og:url`/canonical in `site/index.html` and the redirect in `netlify.toml`; make sure HTTPS is on.
 3. Keep the GitHub repo private; Netlify works with private repos.
 4. Netlify free plan: don't add a payment card / upgrade unless intended, so there's no surprise bill.
 
