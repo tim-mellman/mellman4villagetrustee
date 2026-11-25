@@ -21,6 +21,26 @@
     });
   }
 
+  // ----- Back-to-shortcuts arrow -----
+  // Appears once someone has used the section buttons in the hero, whenever
+  // those buttons are scrolled out of view; tapping it scrolls back to them.
+  var shortcuts = document.getElementById("section-links");
+  var backArrow = document.querySelector(".to-shortcuts");
+  if (shortcuts && backArrow && "IntersectionObserver" in window) {
+    var usedShortcuts = false;
+    var shortcutsInView = true;
+    var updateArrow = function () {
+      backArrow.classList.toggle("is-visible", usedShortcuts && !shortcutsInView);
+    };
+    new IntersectionObserver(function (entries) {
+      shortcutsInView = entries[0].isIntersecting;
+      updateArrow();
+    }).observe(shortcuts);
+    shortcuts.addEventListener("click", function (e) {
+      if (e.target.closest("a")) { usedShortcuts = true; updateArrow(); }
+    });
+  }
+
   // ----- Form links -----
   var forms = data.forms || {};
   document.querySelectorAll("[data-link]").forEach(function (a) {
