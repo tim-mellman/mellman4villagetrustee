@@ -14,8 +14,9 @@ Campaign website. Plain HTML/CSS/JS with no build step. Everything that gets pub
 
 If the form link is ever left empty, the buttons fall back to a pre-addressed email to the campaign inbox.
 
-Once a custom domain is set up, update the `og:image` and `og:url` addresses in `site/index.html`
-(they control the preview image when the site is shared on social media).
+The site lives at https://mellman4villagetrustee.com. The `og:image`, `og:url`, and canonical addresses in
+`site/index.html` point there (they control the preview when the site is shared on social media), and
+`netlify.toml` forwards the old netlify.app address to it.
 
 ## Security
 
