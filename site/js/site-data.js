@@ -32,7 +32,7 @@ window.SITE_DATA = {
     { name: "Judy Deogracias", role: "Former D90 Board of Education member and former Historic Preservation Commission member" },
     { name: "Frowene Rodgers", role: "Fire and Police Commissioner" },
     { name: "Kevin Horan", role: "Fire and Police Commissioner" },
-    { name: "Mike Trucco", role: "Former Fire and Police Commission chair" },
+    { name: "Mike Trucco", role: "Former Board of Fire and Police Commissioners chair" },
     { name: "Raj Chiplunkar", role: "Economic Development Commission member" },
     { name: "Ori Gottlieb", role: "Economic Development Commission member" },
     { name: "Ross Lissuzzo", role: "Ethics Commission member" },
