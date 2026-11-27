@@ -45,3 +45,5 @@ python3 scripts/build_preview.py
 - `tools/petition-to-contacts.gs`: Apps Script for the Mellman4RF contacts list. When "Messaged on Facebook" is
   checked on the Petition signers tab, it adds that person to Sheet1. Install it once under Extensions > Apps Script
   (instructions are at the top of the file).
+- `print/qr-code/`: QR codes for printed materials, linking to https://mellman4villagetrustee.com. Use the SVG files
+  for printing (they scale to any size without blurring); the PNGs are 2220px for tools that need an image.

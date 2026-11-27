@@ -26,6 +26,7 @@ window.SITE_DATA = {
     { name: "Katie Bevan", role: "D90 Board of Education member and former River Forest Public Library Trustee" },
     { name: "Eric Isenberg", role: "D90 Board of Education member" },
     { name: "Kristine Mackey", role: "D90 Board of Education member" },
+    { name: "Josh Gertz", role: "D200 Board of Education member" },
     { name: "Mark Hosty", role: "River Forest Township Clerk" },
     { name: "Jeff Blaine", role: "Former D90 Board of Education president" },
     { name: "John Phelan", role: "Former D200 Board of Education president" },
