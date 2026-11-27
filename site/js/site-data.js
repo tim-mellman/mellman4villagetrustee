@@ -23,9 +23,11 @@ window.SITE_DATA = {
     // officials, then current and former commission members.
     { name: "Cathy Adduci", role: "River Forest Village President" },
     { name: "Lisa Gillis", role: "River Forest Village Trustee" },
+    { name: "Bob O'Connell", role: "River Forest Village Trustee" },
     { name: "Katie Bevan", role: "D90 Board of Education member and former River Forest Public Library Trustee" },
     { name: "Eric Isenberg", role: "D90 Board of Education member" },
     { name: "Kristine Mackey", role: "D90 Board of Education member" },
+    { name: "Josh Gertz", role: "D200 Board of Education member" },
     { name: "Mark Hosty", role: "River Forest Township Clerk" },
     { name: "Jeff Blaine", role: "Former D90 Board of Education president" },
     { name: "John Phelan", role: "Former D200 Board of Education president" },
