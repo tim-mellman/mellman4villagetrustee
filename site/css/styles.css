@@ -205,6 +205,7 @@ html:not(.js) .menu-toggle { display: none; }
   font-size: clamp(1.25rem, 5vw, 1.6rem); font-style: italic; line-height: 1.35;
   margin: 0;
 }
+.hero__support { margin: 0.75rem 0 0; font-size: 1.1rem; font-weight: 700; line-height: 1.4; }
 .hero__photo img {
   width: 100%; height: auto;  /* shown uncropped, exactly as supplied */
   border-radius: var(--radius);
