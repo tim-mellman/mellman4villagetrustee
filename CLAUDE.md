@@ -33,6 +33,17 @@ If the domain or hosting ever changes, remind Tim of these and offer to do them:
 3. The repo is public: before committing, check that nothing private is included (see "Repository" above).
 4. Netlify free plan: don't add a payment card / upgrade unless intended, so there's no surprise bill.
 
+## Netlify credits (free plan)
+300 credits/month (cycle resets on the 24th); each successful production deploy (every merge to `main` that changes
+`site/` or `netlify.toml`) costs 15, so about 20 deploys a month. Previews are free. At 300 the site is PAUSED until
+the reset, so: batch content updates (collect several rounds of endorsements on one PR; Tim merges once or twice a
+week), and tell Tim when a merge would be the Nth this cycle if it's getting close. `netlify.toml`'s `ignore` rule
+skips deploys when nothing in `site/` or `netlify.toml` changed. Tim may upgrade (~$9/mo Personal plan) if needed.
+
+## Endorsement count sentence
+`site/js/main.js` shows "Supported by over N neighbors, including M elected officials and community leaders." in the
+hero automatically once leaders + neighbors > 100 (N rounds down to the nearest 50). No manual edit needed.
+
 ## Rule for this and any future project
 If anything ever needs an API key (email signup, donations, AI features, etc.): the key must never reach the browser
 (no `VITE_`/`NEXT_PUBLIC_`-style frontend env vars, nothing in shipped JS), it lives server-side or in the host's secret

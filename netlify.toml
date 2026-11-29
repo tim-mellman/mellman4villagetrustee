@@ -5,6 +5,10 @@
   publish = "site"
   # No build step: the site is plain HTML, CSS, and JavaScript.
   command = ""
+  # Skip the deploy when nothing the website uses has changed (e.g. only README,
+  # CLAUDE.md, tools/ or print/ changed). Each production deploy uses 15 of the free
+  # plan's 300 monthly credits; skipped builds use none. Exit code 0 = skip.
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- site/ netlify.toml"
 
 # Send visitors on the old netlify.app address to the campaign domain.
 # (Deploy previews use deploy-preview-N--... addresses, so they aren't affected.)
