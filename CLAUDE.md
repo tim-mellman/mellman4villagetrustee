@@ -16,11 +16,21 @@ scripts/styles or third-party embeds without updating it); placeholder endorseme
 Live at https://mellman4villagetrustee.com (custom domain connected; www and netlify.app forward to it).
 Post-launch security checks passed on the custom domain (headers sent, private files 404, no secrets shipped).
 
+## Repository
+This repo (tim-mellman/mellman4villagetrustee) is PUBLIC and is what Netlify deploys from (production branch `main`;
+publish dir `site`; deploy previews are private to the Netlify team). It replaced the private repo
+tim-mellman/mellman-village-trustee, which is archived. History was copied over with two commits' author email changed
+from Tim's personal address to his GitHub noreply address, so the old repo's commits have different hashes:
+never push, merge, or cherry-pick from an old clone of mellman-village-trustee, or the personal email comes back.
+Because the repo is public: never commit anything private (contact lists, petition data, spreadsheet links, phone
+numbers or home addresses beyond what the site already shows, credentials). Commit as
+112341948+tim-mellman@users.noreply.github.com, never a personal address.
+
 If the domain or hosting ever changes, remind Tim of these and offer to do them:
 1. Re-check the live site: fetch the deployed JS/HTML and search for `sk-`, `key`, `secret`, `token`; confirm `/.env`,
    `/README.md`, `/CLAUDE.md` and `/netlify.toml` all 404; confirm the security headers are actually being sent.
 2. Update `og:image`/`og:url`/canonical in `site/index.html` and the redirect in `netlify.toml`; make sure HTTPS is on.
-3. Keep the GitHub repo private; Netlify works with private repos.
+3. The repo is public: before committing, check that nothing private is included (see "Repository" above).
 4. Netlify free plan: don't add a payment card / upgrade unless intended, so there's no surprise bill.
 
 ## Rule for this and any future project
