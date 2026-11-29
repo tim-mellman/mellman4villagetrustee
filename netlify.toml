@@ -7,8 +7,10 @@
   command = ""
   # Skip the deploy when nothing the website uses has changed (e.g. only README,
   # CLAUDE.md, tools/ or print/ changed). Each production deploy uses 15 of the free
-  # plan's 300 monthly credits; skipped builds use none. Exit code 0 = skip.
-  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- site/ netlify.toml"
+  # plan's 300 monthly credits; skipped builds use none. Exit 0 = skip, 1 = deploy.
+  # Only skips when the previous build's commit is present AND nothing changed; if that
+  # commit is missing or unknown (first build, shallow clone, repo switch), it deploys.
+  ignore = "if [ -n \"$CACHED_COMMIT_REF\" ] && git cat-file -e \"$CACHED_COMMIT_REF^{commit}\" 2>/dev/null && git diff --quiet \"$CACHED_COMMIT_REF\" \"$COMMIT_REF\" -- site/ netlify.toml; then exit 0; else exit 1; fi"
 
 # Send visitors on the old netlify.app address to the campaign domain.
 # (Deploy previews use deploy-preview-N--... addresses, so they aren't affected.)
