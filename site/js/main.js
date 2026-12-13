@@ -85,6 +85,19 @@
   var neighbors = (data.neighbors || []).slice().sort(function (a, b) {
     return lastWord(a).localeCompare(lastWord(b), undefined, { numeric: true }) || a.localeCompare(b);
   });
+  // "Supported by over 90 neighbors, including N elected officials and community
+  // leaders": appears on its own once the total passes 90, rounded down to the
+  // nearest 10 ("over 90" at 91-100, "over 100" at 101-110, ...), so it never
+  // needs editing by hand.
+  var support = document.getElementById("support-count");
+  var total = leaders.length + neighbors.length;
+  if (support && total > 90) {
+    var shown = Math.floor((total - 1) / 10) * 10;
+    support.textContent = "Supported by over " + shown + " neighbors, including " +
+      leaders.length + " elected officials and community leaders.";
+    support.hidden = false;
+  }
+
   var list = document.getElementById("neighbors-list");
 
   if (list) {
@@ -97,5 +110,23 @@
     neighbors.forEach(function (name) {
       list.appendChild(el("li", name));
     });
+  }
+
+  // ----- Visitor counts (GoatCounter) -----
+  // Counts page views on the live site only (not deploy previews or local copies),
+  // plus clicks on the "Endorse Nate / Request a yard sign" buttons. No cookies,
+  // nothing personal stored. The counting script is a copy kept in js/count.js, and
+  // the counts go to the dashboard at https://mellman4villagetrustee.goatcounter.com
+  // (netlify.toml's security header allows sending them there and nowhere else).
+  if (location.hostname === "mellman4villagetrustee.com") {
+    document.querySelectorAll('[data-link="support"]').forEach(function (a) {
+      a.setAttribute("data-goatcounter-click", "endorse-button");
+      a.setAttribute("data-goatcounter-title", "Endorse Nate / Request a yard sign");
+    });
+    var counter = document.createElement("script");
+    counter.async = true;
+    counter.src = "js/count.js";
+    counter.setAttribute("data-goatcounter", "https://mellman4villagetrustee.goatcounter.com/count");
+    document.body.appendChild(counter);
   }
 })();
