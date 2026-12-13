@@ -42,7 +42,8 @@ skips deploys when nothing in `site/` or `netlify.toml` changed. Tim may upgrade
 
 ## Endorsement count sentence
 `site/js/main.js` shows "Supported by over N neighbors, including M elected officials and community leaders." in the
-hero automatically once leaders + neighbors > 100 (N rounds down to the nearest 50). No manual edit needed.
+hero automatically once leaders + neighbors > 90 (N rounds down to the nearest 10 up to 100, then to the nearest 50:
+91-100 "over 90", 101-150 "over 100", 151-200 "over 150"). Tim lowered it from 100 to 90 when yard signs went up. No manual edit needed.
 
 ## Rule for this and any future project
 If anything ever needs an API key (email signup, donations, AI features, etc.): the key must never reach the browser

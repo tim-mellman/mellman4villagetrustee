@@ -85,13 +85,15 @@
   var neighbors = (data.neighbors || []).slice().sort(function (a, b) {
     return lastWord(a).localeCompare(lastWord(b), undefined, { numeric: true }) || a.localeCompare(b);
   });
-  // "Supported by over 100 neighbors, including N elected officials and community
-  // leaders": appears on its own once the total passes 100, rounded down to the
-  // nearest 50 ("over 150" at 150+), so it never needs editing by hand.
+  // "Supported by over 90 neighbors, including N elected officials and community
+  // leaders": appears on its own once the total passes 90. Up to 100 it rounds
+  // down to the nearest 10 ("over 90"); past 100, to the nearest 50 ("over 100",
+  // then "over 150" at 151+), so it never needs editing by hand.
   var support = document.getElementById("support-count");
   var total = leaders.length + neighbors.length;
-  if (support && total > 100) {
-    var shown = Math.floor((total - 1) / 50) * 50;
+  if (support && total > 90) {
+    var step = total > 100 ? 50 : 10;
+    var shown = Math.floor((total - 1) / step) * step;
     support.textContent = "Supported by over " + shown + " neighbors, including " +
       leaders.length + " elected officials and community leaders.";
     support.hidden = false;
