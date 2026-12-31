@@ -93,6 +93,7 @@ window.SITE_DATA = {
     "Steve Lefko",
     "Susan Lissuzzo",
     "Camille McLamb",
+    "Carolyn Meanza",
     "Jean Davidson Meister",
     "John Meister",
     "Joe Mitzenmacher",
