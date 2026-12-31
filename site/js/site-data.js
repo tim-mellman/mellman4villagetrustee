@@ -79,6 +79,8 @@ window.SITE_DATA = {
     "Karen Goldberg",
     "Mike Goldberg",
     "Amy Guralnick",
+    "Henry Guralnick",
+    "Sally Guralnick",
     "Jeff Hunkele",
     "Megan Hunkele",
     "Allison Jack",
