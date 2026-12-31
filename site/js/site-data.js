@@ -37,6 +37,7 @@ window.SITE_DATA = {
     { name: "Frowene Rodgers", role: "Fire and Police Commissioner" },
     { name: "Kevin Horan", role: "Fire and Police Commissioner" },
     { name: "Mike Trucco", role: "Former Board of Fire and Police Commissioners chair" },
+    { name: "Julie Jacobs", role: "Former Fire and Police Commissioner" },
     { name: "Raj Chiplunkar", role: "Economic Development Commission member" },
     { name: "Ori Gottlieb", role: "Economic Development Commission member" },
     { name: "Ross Lissuzzo", role: "Ethics Commission member" },
