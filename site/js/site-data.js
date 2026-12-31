@@ -97,6 +97,7 @@ window.SITE_DATA = {
     "Jean Davidson Meister",
     "John Meister",
     "Joe Mitzenmacher",
+    "Kathy Navilio",
     "Chris Niewoehner",
     "Rachel Niewoehner",
     "Ted Perlstein",
