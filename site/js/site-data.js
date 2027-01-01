@@ -117,6 +117,8 @@ window.SITE_DATA = {
     "John Silvestri",
     "Karen Silvestri",
     "Natalie Siragusa",
+    "Nancy Snyder",
+    "Tom Snyder",
     "Joyce St. Clair",
     "Anna Sterk",
     "Adam Stern",
